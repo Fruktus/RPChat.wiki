@@ -1,5 +1,4 @@
-# Effects
-This page describes all the currently available effects.
+This page describes all the currently available effects, their configuration, presets and showcases examples.
 
 ## Text Effects
 ### Template
