@@ -1,7 +1,7 @@
 # Welcome to the RPChat wiki!
 
 ## Syntax Guide
-For the full effect list, their options and examples, go to TODO.
+For the full effect list, their options and examples, go to [Effects Documentation](../Effects).
 To Do
 
 ## Creating Standalone Stories
