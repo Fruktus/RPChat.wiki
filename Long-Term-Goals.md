@@ -1,8 +1,3 @@
-## RPChat Project
-RPChat is a messaging app with heavy emphasis on visual effects and overall immersion, built with role-playing games 
-and visual novels in mind.
-
-### Goals
 - A central server, p2p and offline replay functions
 - Support for standard file formats in messages:
 	- pictures
